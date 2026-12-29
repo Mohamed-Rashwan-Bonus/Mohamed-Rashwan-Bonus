@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Mohamed Rashwan 👋</h1>
 
 <p align="center">
-  <b>Software Developer</b> · Python &amp; Django · C++ · AI &amp; Data
+  <b>Software Developer</b> · Python &amp; Django 
 </p>
 
 ---
